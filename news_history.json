@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/11/google-agent-compute-engine/\">Google Announces Agent Compute Engine for Secure AI Agent Execution</a>  Google introduced Agent Compute Engine, a managed ser",
-    "title": "Google Announces Agent Compute Engine for Secure AI Agent Execution",
-    "link": "https://www.infoq.com/news/2026/11/google-agent-compute-engine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-11-23",
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/\">Claude Code Has Been Leaking Secrets through its \"Don't Ask Again\" Feature</a>  Apiiro discovered that Claude Code exposed ove",
     "title": "Claude Code Has Been Leaking Secrets through its \"Don't Ask Again\" Feature",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Netflix Builds Quasar to Measure the Blast Radius of",
     "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
     "link": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-11-28",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Google Enhances its Open-Source MaxText Training ",
+    "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+    "link": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
