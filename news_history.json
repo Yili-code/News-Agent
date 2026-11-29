@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/\">Claude Code Has Been Leaking Secrets through its \"Don't Ask Again\" Feature</a>  Apiiro discovered that Claude Code exposed ove",
-    "title": "Claude Code Has Been Leaking Secrets through its \"Don't Ask Again\" Feature",
-    "link": "https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-11-24",
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/qcon-sf-openai-lessons/\">QCon San Francisco 2026: Lessons from Building a $100M Product in Six Weeks at OpenAI</a>  OpenAI built the ChatGPT ads product in ",
     "title": "QCon San Francisco 2026: Lessons from Building a $100M Product in Six Weeks at OpenAI",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Google Enhances its Open-Source MaxText Training ",
     "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
     "link": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-11-29",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Anthropic Introduces Claude Ship to Review, Fix, and App",
+    "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+    "link": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
