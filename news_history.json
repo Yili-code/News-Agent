@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-11-26",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/11/mock-service-worker-v3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Mock Service Worker Releases v3.0 with ESM-Only Build, ",
-    "title": "Mock Service Worker Releases v3.0 with ESM-Only Build, Socket-Based Interception and GraphQL Subs",
-    "link": "https://www.infoq.com/news/2026/11/mock-service-worker-v3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
-    "date": "2026-11-26",
     "summary": "<a href=\"https://arxiv.org/abs/2611.33174\">MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory</a>  Long-horizon LLM agents often fail because traditi",
     "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
     "link": "https://arxiv.org/abs/2611.33174",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">DoorDash Cuts LLM Search Costs by 98% by Decoupling ",
     "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
     "link": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-01",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Kent Beck on Features With Futures</a>  Kent Beck a",
+    "title": "QCon San Francisco 2026: Kent Beck on Features With Futures",
+    "link": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
