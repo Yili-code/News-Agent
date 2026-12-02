@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "summary": "<a href=\"https://arxiv.org/abs/2611.33174\">MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory</a>  Long-horizon LLM agents often fail because traditi",
-    "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
-    "link": "https://arxiv.org/abs/2611.33174",
-    "category": "LLM 與 AI 研究論文",
-    "source": "cs.CL updates on arXiv.org"
-  },
-  {
     "date": "2026-11-27",
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">QCon San Francisco 2026: How to Kill the Code Revi",
     "title": "QCon San Francisco 2026: How to Kill the Code Review",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Kent Beck on Features With Futures</a>  Kent Beck a",
     "title": "QCon San Francisco 2026: Kent Beck on Features With Futures",
     "link": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-02",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Context Goes Generally Available With Free Shared Graphs fo",
+    "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+    "link": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
