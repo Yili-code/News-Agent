@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-11-27",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">QCon San Francisco 2026: How to Kill the Code Revi",
-    "title": "QCon San Francisco 2026: How to Kill the Code Review",
-    "link": "https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
-    "date": "2026-11-27",
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Meta Brings Code Review Auto-Approval More Mainstream ",
     "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
     "link": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Context Goes Generally Available With Free Shared Graphs fo",
     "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
     "link": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-03",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Devframe: A Framework-Neutral Foundation for Pluggable DevT",
+    "title": "Devframe: A Framework-Neutral Foundation for Pluggable DevTools",
+    "link": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
