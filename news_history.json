@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Google Enhances its Open-Source MaxText Training ",
-    "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-    "link": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-11-29",
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Anthropic Introduces Claude Ship to Review, Fix, and App",
     "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Cloudflare Adopts QuePaxa, a Leaderless Consensus ",
     "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
     "link": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-06",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Google Open-Sources ABFS to Accelerate Development",
+    "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+    "link": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
