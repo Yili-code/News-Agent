@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-11-30",
-    "summary": "<a href=\"https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows\">Mercor Plans Asia Expansion as Demand for AI Training Data Grows</a>  AI training data start",
-    "title": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
-    "link": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
-    "category": "AI 巨頭內幕與商業獨家",
-    "source": "The Information"
-  },
-  {
-    "date": "2026-11-30",
     "summary": "<a href=\"https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">DoorDash Cuts LLM Search Costs by 98% by Decoupling ",
     "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
     "link": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and",
     "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
     "link": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-07",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Chrome 154 Introduces frame-sizing CSS Property, Replacing p",
+    "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+    "link": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
