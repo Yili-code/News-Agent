@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Context Goes Generally Available With Free Shared Graphs fo",
-    "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
-    "link": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-03",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Devframe: A Framework-Neutral Foundation for Pluggable DevT",
     "title": "Devframe: A Framework-Neutral Foundation for Pluggable DevTools",
@@ -74,5 +66,13 @@
   {
     "date": "2026-12-09",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/gemini-decisions-api/\">Google Gemini Decisions API</a> bypasses text generation to evaluate up to 1,000 choices per multimodal input, returning calibrated p"
+  },
+  {
+    "date": "2026-12-10",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/\">Cloudflare Lets Websites Expose a Search Endpoint for AI Agents</a>  Cloudflare introduced <b>Search for Agents</b>, allowing",
+    "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
+    "link": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
   }
 ]
