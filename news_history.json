@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-12-06",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Google Open-Sources ABFS to Accelerate Development",
-    "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
-    "link": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
-    "date": "2026-12-06",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Microsoft Generalizes Foundry Local and GitHub En",
     "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
     "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -74,5 +66,9 @@
     "link": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-14",
+    "summary": "<a href=\"https://www.infoq.com/articles/engineering-trust-ai-modernization/\">Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops</a>  Recen"
   }
 ]
