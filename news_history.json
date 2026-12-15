@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Microsoft Generalizes Foundry Local and GitHub En",
-    "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
-    "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-07",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and",
     "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
@@ -70,5 +62,13 @@
   {
     "date": "2026-12-14",
     "summary": "<a href=\"https://www.infoq.com/articles/engineering-trust-ai-modernization/\">Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops</a>  Recen"
+  },
+  {
+    "date": "2026-12-15",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Previews Aurora PostgreSQL Integration wi",
+    "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+    "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
   }
 ]
