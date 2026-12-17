@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "summary": "<a href=\"https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Dependable Decisions from Probabilistic Co",
-    "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
-    "link": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-09",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/gemini-decisions-api/\">Google Gemini Decisions API</a> bypasses text generation to evaluate up to 1,000 choices per multimodal input, returning calibrated p"
   },
@@ -68,6 +60,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/github-agent-host-protocol/\">Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions</a>  GitHub introduced the Agent Host Protocol (AHP) t",
     "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
     "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-17",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">TanStack Start 1.0 Ships as Stable, Pitching Explicit",
+    "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+    "link": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
