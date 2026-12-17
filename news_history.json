@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Chrome 154 Introduces frame-sizing CSS Property, Replacing p",
-    "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
-    "link": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-08",
     "summary": "<a href=\"https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Dependable Decisions from Probabilistic Co",
     "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
@@ -68,6 +60,14 @@
     "summary": "<a href=\"https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Building Privacy-Aware MCP Servers: An Engineeri",
     "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
     "link": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-17",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/github-agent-host-protocol/\">Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions</a>  GitHub introduced the Agent Host Protocol (AHP) t",
+    "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+    "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
