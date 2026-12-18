@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/gemini-decisions-api/\">Google Gemini Decisions API</a> bypasses text generation to evaluate up to 1,000 choices per multimodal input, returning calibrated p"
-  },
-  {
     "date": "2026-12-10",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/\">Cloudflare Lets Websites Expose a Search Endpoint for AI Agents</a>  Cloudflare introduced <b>Search for Agents</b>, allowing",
     "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
@@ -70,5 +66,13 @@
     "link": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-18",
+    "summary": "<a href=\"https://arxiv.org/abs/2612.25259\">TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</a>  RAG systems typically verify citations after retrieval and shortlisting, causing",
+    "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+    "link": "https://arxiv.org/abs/2612.25259",
+    "category": "LLM 與 AI 研究論文",
+    "source": "cs.CL updates on arXiv.org"
   }
 ]
