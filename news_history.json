@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/\">Cloudflare Lets Websites Expose a Search Endpoint for AI Agents</a>  Cloudflare introduced <b>Search for Agents</b>, allowing",
-    "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
-    "link": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-11",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">GitLab 19.6 Expands Agentic Development with Greater",
     "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
@@ -74,5 +66,13 @@
     "link": "https://arxiv.org/abs/2612.25259",
     "category": "LLM 與 AI 研究論文",
     "source": "cs.CL updates on arXiv.org"
+  },
+  {
+    "date": "2026-12-18",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">LinkedIn Uses Database PIN to Preserve Consist",
+    "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+    "link": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
   }
 ]
