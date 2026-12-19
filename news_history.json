@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Launches Elastic Load Balancing for Envoy wi",
-    "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
-    "link": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-13",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Amazon CloudFront Saw a 4x Traffic Surge During GTA V",
     "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
@@ -72,6 +64,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">When Software Becomes a User: Identity and Author",
     "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
     "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-19",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Cloudflare Introduces Spending Limits for Workers a",
+    "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+    "link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
