@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Amazon CloudFront Saw a 4x Traffic Surge During GTA V",
-    "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-    "link": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-14",
     "summary": "<a href=\"https://www.infoq.com/articles/engineering-trust-ai-modernization/\">Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops</a>  Recen"
   },
@@ -72,6 +64,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Cloudflare Introduces Spending Limits for Workers a",
     "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
     "link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-20",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">OpenAI at QCon AI NY 2026: How AI Reshapes Organizatio",
+    "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+    "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
