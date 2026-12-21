@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "summary": "<a href=\"https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Building Privacy-Aware MCP Servers: An Engineeri",
-    "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
-    "link": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-17",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/github-agent-host-protocol/\">Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions</a>  GitHub introduced the Agent Host Protocol (AHP) t",
     "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Copilot Fusion Optimizes Each Turn of an Agentic ",
     "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
     "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-21",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Pinterest Rebuilds Guardian Abuse Platform, Reduci",
+    "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+    "link": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
