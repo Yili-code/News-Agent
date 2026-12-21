@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Previews Aurora PostgreSQL Integration wi",
-    "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-    "link": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-16",
     "summary": "<a href=\"https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Building Privacy-Aware MCP Servers: An Engineeri",
     "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
@@ -78,5 +70,13 @@
     "link": "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers",
     "category": "AI 巨頭內幕與商業獨家",
     "source": "The Information"
+  },
+  {
+    "date": "2026-12-21",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Copilot Fusion Optimizes Each Turn of an Agentic ",
+    "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+    "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
   }
 ]
