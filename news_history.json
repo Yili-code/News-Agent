@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">TanStack Start 1.0 Ships as Stable, Pitching Explicit",
-    "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
-    "link": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-18",
     "summary": "<a href=\"https://arxiv.org/abs/2612.25259\">TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</a>  RAG systems typically verify citations after retrieval and shortlisting, causing",
     "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">groundcover Launches Investigations for On-Call Eng",
     "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
     "link": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-22",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Anthropic Scales Code Review with Outcome-Driven Policies, Cutt",
+    "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+    "link": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
