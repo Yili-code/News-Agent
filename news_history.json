@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">LinkedIn Uses Database PIN to Preserve Consist",
-    "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
-    "link": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-19",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">When Software Becomes a User: Identity and Author",
     "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Releases Harness Optimization for Strands Evals<",
     "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
     "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-23",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Anthropic Shifts Claude Code Best Practices From Prompt T",
+    "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+    "link": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
