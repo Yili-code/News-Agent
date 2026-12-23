@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-12-18",
-    "summary": "<a href=\"https://arxiv.org/abs/2612.25259\">TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</a>  RAG systems typically verify citations after retrieval and shortlisting, causing",
-    "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-    "link": "https://arxiv.org/abs/2612.25259",
-    "category": "LLM 與 AI 研究論文",
-    "source": "cs.CL updates on arXiv.org"
-  },
-  {
-    "date": "2026-12-18",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">LinkedIn Uses Database PIN to Preserve Consist",
     "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
     "link": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Anthropic Scales Code Review with Outcome-Driven Policies, Cutt",
     "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
     "link": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-23",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">AWS Releases Harness Optimization for Strands Evals<",
+    "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+    "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
