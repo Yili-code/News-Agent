@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-12-19",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">When Software Becomes a User: Identity and Author",
-    "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-    "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
-    "date": "2026-12-19",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Cloudflare Introduces Spending Limits for Workers a",
     "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
     "link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Anthropic Shifts Claude Code Best Practices From Prompt T",
     "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
     "link": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-24",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">QCon AI NY 2026: Databricks Scales Coding Agents v",
+    "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+    "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
