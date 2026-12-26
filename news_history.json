@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-12-21",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Copilot Fusion Optimizes Each Turn of an Agentic ",
-    "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-    "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
-    "date": "2026-12-21",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Pinterest Rebuilds Guardian Abuse Platform, Reduci",
     "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
     "link": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -72,6 +64,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/\">AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL</a>  AWS introduced preview support for Database Clust",
     "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
     "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-26",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Cloudflare Open-Sources Infire, a Rust Infere",
+    "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+    "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
