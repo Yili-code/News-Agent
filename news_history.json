@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Testing AI Systems: Same Techniques on a Different Landscap",
-    "title": "Testing AI Systems: Same Techniques on a Different Landscape",
-    "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
     "date": "2026-12-25",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/java-parquet-writer/\">Hardwood 1.1 Evolves AI-Native Parquet Reader Into Parallel Writer</a>  Hardwood 1.1 introduces multi-threaded writing for local and S"
   },
@@ -72,6 +64,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/\">Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation</a>  Lightpanda 1.0 has reached general avai",
     "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
     "link": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-30",
+    "summary": "<a href=\"https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Article: Feeding Enterprise Knowledge Int",
+    "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+    "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
