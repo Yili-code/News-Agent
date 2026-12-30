@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-25",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/java-parquet-writer/\">Hardwood 1.1 Evolves AI-Native Parquet Reader Into Parallel Writer</a>  Hardwood 1.1 introduces multi-threaded writing for local and S"
-  },
-  {
     "date": "2026-12-26",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/\">AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL</a>  AWS introduced preview support for Database Clust",
     "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
@@ -72,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Article: Feeding Enterprise Knowledge Int",
     "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
     "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2026-12-30",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Agoda Simplifies Complex Filter State Management with ",
+    "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+    "link": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
