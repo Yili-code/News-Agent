@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-12-28",
-    "summary": "<a href=\"https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Do You Know What Claude Installs on Your Local Machine Wh",
-    "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
-    "link": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "category": "軟體架構與資工工程實務",
-    "source": "InfoQ"
-  },
-  {
-    "date": "2026-12-28",
     "summary": "<a href=\"https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">Grab Redesigns Shared Merchant Data Service to C",
     "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
     "link": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -76,6 +68,14 @@
     "summary": "<a href=\"https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">LeaderboardCoup Campaign Hijacks skills.sh Rankin",
     "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
     "link": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "category": "軟體架構與資工工程實務",
+    "source": "InfoQ"
+  },
+  {
+    "date": "2027-01-02",
+    "summary": "<a href=\"https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global\">DBTrail Uses DuckDB and Parquet for PostgreSQL An",
+    "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+    "link": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
     "category": "軟體架構與資工工程實務",
     "source": "InfoQ"
   }
